@@ -1,0 +1,64 @@
+body {
+  background-color: cadetblue;
+}
+
+.row1 {
+    background-color: #048f8f;
+    color: #000000;
+}
+.row1:hover {
+    background-color: #f5f504;
+    color: #0007c7;
+}
+
+.row2 {
+    background-color: #f5f504;
+    color: #0007c7;
+}
+
+.row2:hover {
+    background-color: #048f8f;
+    color: #000000;
+}
+
+.transform.circle-container {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  background: #999;
+  border-radius: 50%;
+  margin: 40px auto;
+}
+
+
+.big-circle {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: gray;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* центральне біле коло */
+.center {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: white;
+  position: absolute;
+}
+
+/* маленькі круги навколо */
+.small {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: white;
+
+  /* обертання по колу */
+  transform: rotate(calc(var(--i) * 45deg)) translate(90px);
+}
